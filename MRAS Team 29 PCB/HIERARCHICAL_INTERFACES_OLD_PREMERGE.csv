@@ -1,0 +1,36 @@
+Sheet,Net name,Sheet pin direction,Electrical note
+Power,+5V_SYS,output,
+Power,+3V3_D,output,
+Power,+3V3_A,output,
+Power,+5V_RX,output,
+Power,+5V_TX,output,
+Power,GND,passive,
+STM32,+3V3_D,input,
+STM32,+3V3_A,input,
+STM32,GND,passive,
+STM32,TX_PWM_100K,output,
+STM32,TX_ENABLE,output,
+STM32,TX_DIRECTION,output,
+STM32,TX_FAULT,input,
+STM32,TX_CURRENT_ADC,input,
+STM32,TX_DAC_REF,output,
+STM32,RX_OUT_5V,input,5 V RX output. Do not connect directly to STM32 ADC
+TX placeholder,+5V_TX,input,No circuit placed yet
+TX placeholder,GND,passive,No circuit placed yet
+TX placeholder,TX_PWM_100K,input,No circuit placed yet
+TX placeholder,TX_ENABLE,input,No circuit placed yet
+TX placeholder,TX_DIRECTION,input,No circuit placed yet
+TX placeholder,TX_FAULT,output,No circuit placed yet
+TX placeholder,TX_CURRENT_ADC,output,No circuit placed yet
+TX placeholder,TX_DAC_REF,input,No circuit placed yet
+TX placeholder,TX_COIL_A,passive,No circuit placed yet
+TX placeholder,TX_COIL_B,passive,No circuit placed yet
+RX placeholder,+5V_RX,input,No circuit placed yet
+RX placeholder,GND,passive,No circuit placed yet
+RX placeholder,RX_COIL_A,passive,No circuit placed yet
+RX placeholder,RX_COIL_B,passive,No circuit placed yet
+RX placeholder,RX_OUT_5V,output,5 V RX output. Do not connect directly to STM32 ADC
+Probe placeholder,TX_COIL_A,passive,No circuit placed yet
+Probe placeholder,TX_COIL_B,passive,No circuit placed yet
+Probe placeholder,RX_COIL_A,passive,No circuit placed yet
+Probe placeholder,RX_COIL_B,passive,No circuit placed yet

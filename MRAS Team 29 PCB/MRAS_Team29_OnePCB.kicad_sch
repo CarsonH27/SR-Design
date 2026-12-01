@@ -1,0 +1,1319 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "a8803dca-99fe-4359-9255-1ad440806a58")
+	(paper "A1")
+	(title_block
+		(title "MRAS_Team29 - Overview")
+		(date "2026-11-14")
+		(rev "0.2")
+		(company "Purdue ECE 49595 / MRAS Team 29")
+	)
+	(lib_symbols)
+	(text "Integrated: Power + STM32 + Jonathan TX + 3.3 V receiver buffer. Coil connectors pending."
+		(exclude_from_sim no)
+		(at 35 45 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+			)
+			(justify left bottom)
+		)
+		(uuid "2f01d17b-9f2a-4bfa-8f24-8fb7fe5bc322")
+	)
+	(text "TX 5V feed is DNP/open until driver frequency, current, and supply limits are validated."
+		(exclude_from_sim no)
+		(at 35 458 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "565d8a01-b569-4df8-80fc-0a12c64deea9")
+	)
+	(text "Current design: STM32L432KCU6 | USB-C 5 V | digital and analog 3.3 V | 100 kHz coil excitation."
+		(exclude_from_sim no)
+		(at 35 50 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+			)
+			(justify left bottom)
+		)
+		(uuid "59253cac-5be8-4f8d-95d4-b584a222cc5e")
+	)
+	(text "MRAS TEAM 29"
+		(exclude_from_sim no)
+		(at 35 30 0)
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.35)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "5cc543c7-b22e-4aa3-af68-15bb2f6d1af1")
+	)
+	(text "TX and RX are electrically separate schematic sheets on the SAME ONE PCB; F8 update still required."
+		(exclude_from_sim no)
+		(at 35 467 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "a242308a-501e-424b-84eb-963ed6152ed9")
+	)
+	(text "Coils: TX connector not designed. RX 530 nH reference modeled OFF-BOARD (not a PCB footprint)."
+		(exclude_from_sim no)
+		(at 35 440 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "b5d4a0c9-e049-4dba-b70d-28b0aa8e2c57")
+	)
+	(text "Critical integration: receiver reference is 3.3 V biased; STM32 ADC input divider is retained and attenuates the signal."
+		(exclude_from_sim no)
+		(at 35 449 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "ca76f80e-d6ed-4c28-be4c-d69221943c52")
+	)
+	(wire
+		(pts
+			(xy 310 186.44) (xy 294.76 186.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00a43f59-9012-47bc-a12e-a68e41680767")
+	)
+	(wire
+		(pts
+			(xy 310 129.29) (xy 294.76 129.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01e66b78-19ee-4421-8e27-b8bc1400a607")
+	)
+	(wire
+		(pts
+			(xy 310 117.86) (xy 294.76 117.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "048e5175-dcaa-41c0-af6b-bdfb5ba98c37")
+	)
+	(wire
+		(pts
+			(xy 50 95) (xy 34.76 95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19bd49e3-31bb-4762-b8fe-c9f947d28f15")
+	)
+	(wire
+		(pts
+			(xy 550 129.29) (xy 534.76 129.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1de1dd09-3948-4775-bfd6-6687cfffa4de")
+	)
+	(wire
+		(pts
+			(xy 550 106.43) (xy 534.76 106.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2303fbb9-7ac4-4e13-9c92-49ef61999739")
+	)
+	(wire
+		(pts
+			(xy 310 175.01) (xy 294.76 175.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42aa0cca-ff5d-4dce-a0d5-af0918261428")
+	)
+	(wire
+		(pts
+			(xy 310 152.15) (xy 294.76 152.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c990f54-33ff-46fe-826c-f785c7ca284c")
+	)
+	(wire
+		(pts
+			(xy 550 163.58) (xy 534.76 163.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53391839-b8d6-4647-ac94-0a594785622c")
+	)
+	(wire
+		(pts
+			(xy 310 303) (xy 294.76 303)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "556c6b6f-dd84-49ef-ad1b-716732442504")
+	)
+	(wire
+		(pts
+			(xy 310 163.58) (xy 294.76 163.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "591028d1-7a98-4964-85e7-472f1dc8483f")
+	)
+	(wire
+		(pts
+			(xy 550 314.43) (xy 534.76 314.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66b2eaf5-8b6f-4c71-8701-65a61d90a68f")
+	)
+	(wire
+		(pts
+			(xy 550 325.86) (xy 534.76 325.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70ba4be6-3887-46b6-bd3c-ea22cdc23d3e")
+	)
+	(wire
+		(pts
+			(xy 550 186.44) (xy 534.76 186.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80685e6c-a610-4c19-bc38-ad0138ad1485")
+	)
+	(wire
+		(pts
+			(xy 550 348.72) (xy 534.76 348.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81934d98-8cb1-46c2-9265-5efaf11e9c1b")
+	)
+	(wire
+		(pts
+			(xy 550 95) (xy 534.76 95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "869d6397-5261-42a7-8cb8-a05e0ed817ca")
+	)
+	(wire
+		(pts
+			(xy 550 197.87) (xy 534.76 197.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c44b730-c96f-412b-b0df-79839650cec0")
+	)
+	(wire
+		(pts
+			(xy 550 303) (xy 534.76 303)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e2344fc-27ab-402a-bb70-7457aba154dd")
+	)
+	(wire
+		(pts
+			(xy 310 314.43) (xy 294.76 314.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96b40a56-20eb-468b-ac18-a15405bf201b")
+	)
+	(wire
+		(pts
+			(xy 310 140.72) (xy 294.76 140.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98cdbfa8-e2cb-4f8a-94b8-1a3af9da48b8")
+	)
+	(wire
+		(pts
+			(xy 550 337.29) (xy 534.76 337.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a654e9e9-b61c-41c5-97e5-772ca5b37111")
+	)
+	(wire
+		(pts
+			(xy 310 95) (xy 294.76 95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa7ccf98-f681-4cb7-958c-f55e93ff449c")
+	)
+	(wire
+		(pts
+			(xy 550 152.15) (xy 534.76 152.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad5dfff5-be25-4450-a7f3-9defc8f00b52")
+	)
+	(wire
+		(pts
+			(xy 50 129.29) (xy 34.76 129.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae094dd6-0541-4449-b73e-ec88c896c3f4")
+	)
+	(wire
+		(pts
+			(xy 310 325.86) (xy 294.76 325.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aff95b6a-c2d5-45c8-ae1a-9e56da61baf2")
+	)
+	(wire
+		(pts
+			(xy 50 106.43) (xy 34.76 106.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b70bbae0-9557-4a36-b9b5-9a1adaaa3e09")
+	)
+	(wire
+		(pts
+			(xy 50 152.15) (xy 34.76 152.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c04d84c8-e7ca-41cb-8f47-251f89394e71")
+	)
+	(wire
+		(pts
+			(xy 50 117.86) (xy 34.76 117.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc96fca6-fa90-4076-80f0-7a76320784ee")
+	)
+	(wire
+		(pts
+			(xy 550 175.01) (xy 534.76 175.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e32007bd-111e-49a1-bb30-81c4e4723f60")
+	)
+	(wire
+		(pts
+			(xy 310 337.29) (xy 294.76 337.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0f55c82-e9e7-45af-b37b-8e9661bcffc0")
+	)
+	(wire
+		(pts
+			(xy 550 117.86) (xy 534.76 117.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5e42c8b-44ce-4a0e-b4f5-25ddb9a55fa3")
+	)
+	(wire
+		(pts
+			(xy 550 140.72) (xy 534.76 140.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fad6e897-14af-4977-815e-b9c31476d816")
+	)
+	(wire
+		(pts
+			(xy 50 140.72) (xy 34.76 140.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb9645fb-53c9-4b9c-9e4c-26244ef37023")
+	)
+	(wire
+		(pts
+			(xy 310 197.87) (xy 294.76 197.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcace817-0ca3-482f-a261-9e8d89a3acbf")
+	)
+	(wire
+		(pts
+			(xy 310 106.43) (xy 294.76 106.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe20152b-bb0e-410a-972e-f9bfbd42780a")
+	)
+	(label "+3V3_D"
+		(at 294.76 95 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "042e75a0-8c8a-4280-b9f3-bf2f3f63c236")
+	)
+	(label "TX_COIL_A"
+		(at 534.76 175.01 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "182b9434-fdb0-452a-9789-82b65aacec0a")
+	)
+	(label "+3V3_A"
+		(at 534.76 303 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "1da04e94-3896-4889-b660-5585b7bb219c")
+	)
+	(label "+5V_RX"
+		(at 34.76 129.29 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "1e5bb6d5-c825-4356-87b5-be390cdbbaca")
+	)
+	(label "GND"
+		(at 34.76 152.15 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "22393760-27fa-41e9-9c90-a4618c96e406")
+	)
+	(label "TX_SDATA"
+		(at 534.76 129.29 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "26186b52-358d-4a6a-b72d-e7c5b6808c41")
+	)
+	(label "TX_FSYNC"
+		(at 534.76 140.72 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "34b6223c-05d4-4420-82dd-3c7c42c2f2d4")
+	)
+	(label "RX_COIL_B"
+		(at 294.76 337.29 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "38eb080f-e047-4f5f-9342-5c9feb35f4d7")
+	)
+	(label "RX_COIL_A"
+		(at 534.76 325.86 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "39b51b37-ad45-4a10-9590-40f6c78859c7")
+	)
+	(label "+5V_TX"
+		(at 34.76 140.72 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "548828c8-4588-4606-8615-1f4653b41738")
+	)
+	(label "+3V3_A"
+		(at 34.76 117.86 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "5c76835b-6523-4f4a-b0a5-ede4ee41e58c")
+	)
+	(label "RX_COIL_B"
+		(at 534.76 337.29 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "605b0734-66fa-4758-9c93-a3293c414874")
+	)
+	(label "+5V_SYS"
+		(at 34.76 95 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "6998e4bf-8e3d-4be8-80a3-e6830cbe24a8")
+	)
+	(label "+3V3_A"
+		(at 534.76 95 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "72da72d2-2736-4ae3-b10f-4a40b3222c7e")
+	)
+	(label "GND"
+		(at 294.76 117.86 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "7e2476f5-c994-4791-8fce-742612c2e033")
+	)
+	(label "+3V3_D"
+		(at 34.76 106.43 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "804231b4-9a96-4638-867a-0a7bbb4c8b07")
+	)
+	(label "TX_COIL_B"
+		(at 294.76 314.43 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "809328d1-bae3-4098-972c-4b099429a6f7")
+	)
+	(label "TX_FAULT"
+		(at 294.76 163.58 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "85f423d0-88b7-4279-b505-2143779bfa90")
+	)
+	(label "TX_SCLK"
+		(at 534.76 117.86 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "91347958-a512-47a0-9c0e-6add90c25ce7")
+	)
+	(label "TX_DRIVER_PENDING"
+		(at 534.76 197.87 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "9663ef0f-6c08-4548-b1a1-cbee472b2adf")
+	)
+	(label "TX_PWM_100K"
+		(at 294.76 129.29 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "97329e83-9591-4ccb-bb1a-670f2a8b96a5")
+	)
+	(label "TX_DIRECTION"
+		(at 294.76 152.15 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "9ddba242-5d93-46c8-aa0f-b2d4168d47c5")
+	)
+	(label "RX_OUT_3V3"
+		(at 534.76 348.72 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "9efe965b-2bcc-4e20-bb40-e14a10bd2a38")
+	)
+	(label "TX_COIL_B"
+		(at 534.76 186.44 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "a899cb41-a2a9-48aa-a0fd-f15bd2d104cd")
+	)
+	(label "TX_DAC_REF"
+		(at 294.76 186.44 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "bc8c069f-98b1-4e33-b1cf-565706b012e0")
+	)
+	(label "TX_COIL_A"
+		(at 294.76 303 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "cab4148c-4bfb-45be-94aa-b3080fd8fdf0")
+	)
+	(label "RX_OUT_3V3"
+		(at 294.76 197.87 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "ccd26c15-81a5-48c8-b953-f82b36fcece5")
+	)
+	(label "+3V3_A"
+		(at 294.76 106.43 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "cd2f70ac-8e20-45a8-9f09-dd18d2ebd563")
+	)
+	(label "GND"
+		(at 534.76 106.43 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "dcccb31f-6e1d-4f32-b33f-d0ce3a3d9635")
+	)
+	(label "RX_COIL_A"
+		(at 294.76 325.86 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "dd5372a8-5dd9-4ef2-9a02-694dc16d7ef3")
+	)
+	(label "TX_ENABLE"
+		(at 294.76 140.72 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "e5f2118f-63a7-455f-b0b7-7e403b90a983")
+	)
+	(label "GND"
+		(at 534.76 314.43 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "f0e201b5-4e04-4c63-9ddc-75fc86e4e3c3")
+	)
+	(label "TX_CURRENT_ADC"
+		(at 294.76 175.01 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "f1273232-dd6a-4972-9db6-efe44abd6a34")
+	)
+	(label "TX_WAVE_OUT"
+		(at 534.76 163.58 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "f5186d55-3a39-4442-a94c-e0c16a27a4d0")
+	)
+	(label "TX_MCLK"
+		(at 534.76 152.15 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "f97a551a-8dc0-4d4a-848b-eaa83fe9169e")
+	)
+	(sheet
+		(at 310 85)
+		(size 206 150)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "98ec7b67-4a5e-4d75-8ee1-729e0e066e56")
+		(property "Sheetname" "STM32_Integration"
+			(at 316 81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02_STM32_Integration.kicad_sch"
+			(at 316 240 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "+3V3_D" input
+			(at 310 95 180)
+			(uuid "3970ec1d-0abe-461a-b7fc-8662a1678cdd")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "+3V3_A" input
+			(at 310 106.43 180)
+			(uuid "2fb7cfcb-70d8-449c-8863-c3b1cb4e2942")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "GND" passive
+			(at 310 117.86 180)
+			(uuid "b6e98dae-328c-4dfb-a1da-b2b268ad02bd")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "TX_PWM_100K" output
+			(at 310 129.29 180)
+			(uuid "cd61df7e-1be5-4617-bf87-3ecc60d9692c")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "TX_ENABLE" output
+			(at 310 140.72 180)
+			(uuid "84fe6183-1629-4517-87b0-1c3684e35644")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "TX_DIRECTION" output
+			(at 310 152.15 180)
+			(uuid "36931a52-33d4-4401-b01c-3f12e18331ed")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "TX_FAULT" input
+			(at 310 163.58 180)
+			(uuid "1a4e9621-e93e-4e3a-9dba-51b6427a0653")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "TX_CURRENT_ADC" input
+			(at 310 175.01 180)
+			(uuid "e6a36288-b1a3-45ea-a7fc-88bc9d9b6852")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "TX_DAC_REF" output
+			(at 310 186.44 180)
+			(uuid "e600846c-0a52-479c-937e-587ebe342db9")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "RX_OUT_3V3" input
+			(at 310 197.87 180)
+			(uuid "14512448-b304-452d-9346-ed4e9a2171cf")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(instances
+			(project "MRAS_Team29_OnePCB"
+				(path "/a8803dca-99fe-4359-9255-1ad440806a58"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 310 293)
+		(size 206 104)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "c18b1d2d-b79c-4451-9932-af406041d17e")
+		(property "Sheetname" "Peter_Coils"
+			(at 316 289 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "05_Coils_ADD_LATER.kicad_sch"
+			(at 316 402 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "TX_COIL_A" passive
+			(at 310 303 180)
+			(uuid "3bb1dca3-2fd7-4bf5-8de9-1d81f7a1389e")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "TX_COIL_B" passive
+			(at 310 314.43 180)
+			(uuid "823956cb-9c0d-4297-bc02-7fc41373cd6f")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "RX_COIL_A" passive
+			(at 310 325.86 180)
+			(uuid "625f3526-ffab-4d24-8b92-4ad43664c447")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "RX_COIL_B" passive
+			(at 310 337.29 180)
+			(uuid "d2389bc3-4438-49c0-9ee4-0d46cff56950")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(instances
+			(project "MRAS_Team29_OnePCB"
+				(path "/a8803dca-99fe-4359-9255-1ad440806a58"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 550 293)
+		(size 210 112)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "dd5964dd-6214-49e7-9b98-b3702b18bc7b")
+		(property "Sheetname" "Doug_Receiver"
+			(at 556 289 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "04_Doug_Receiver.kicad_sch"
+			(at 556 410 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "+3V3_A" input
+			(at 550 303 180)
+			(uuid "f4d97607-8e67-49e9-8af0-12f3bc0818b3")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "GND" passive
+			(at 550 314.43 180)
+			(uuid "d196aa73-35b9-48fa-a771-ac51a52c88bb")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "RX_COIL_A" passive
+			(at 550 325.86 180)
+			(uuid "f1210b54-2130-4f2f-ae3f-58486ebcddd6")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "RX_COIL_B" passive
+			(at 550 337.29 180)
+			(uuid "d456e6e3-0b6d-4e37-a1c7-8d748d2c7449")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "RX_OUT_3V3" output
+			(at 550 348.72 180)
+			(uuid "dede0818-5b61-4723-b073-276f4bc52d22")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(instances
+			(project "MRAS_Team29_OnePCB"
+				(path "/a8803dca-99fe-4359-9255-1ad440806a58"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 50 85)
+		(size 200 118)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "f21c6840-bda2-46d9-8d2e-90c4aa179587")
+		(property "Sheetname" "Power_5V_3V3"
+			(at 56 81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01_Power_5V_3V3.kicad_sch"
+			(at 56 208 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "+5V_SYS" output
+			(at 50 95 180)
+			(uuid "34b6b0a9-275f-4a2b-a996-f000ec9defc9")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "+3V3_D" output
+			(at 50 106.43 180)
+			(uuid "d08a8220-993b-4dbe-8991-2f1820559756")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "+3V3_A" output
+			(at 50 117.86 180)
+			(uuid "3b296794-5330-4626-86e6-d27633768f07")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "+5V_RX" output
+			(at 50 129.29 180)
+			(uuid "b927b6ba-4fe8-4129-b7e8-0cec5665a0d9")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "+5V_TX" output
+			(at 50 140.72 180)
+			(uuid "42570850-3931-4d93-8fcc-73043cd850ab")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "GND" passive
+			(at 50 152.15 180)
+			(uuid "7ecdad1a-e8d7-4d02-9c01-4e94c64c7811")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(instances
+			(project "MRAS_Team29_OnePCB"
+				(path "/a8803dca-99fe-4359-9255-1ad440806a58"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 550 85)
+		(size 210 156)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "f8a3fa52-3154-4e5d-89b3-55e9e484d584")
+		(property "Sheetname" "Jon_Transmitter"
+			(at 556 81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "03_Jon_Transmitter.kicad_sch"
+			(at 556 246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(pin "+3V3_A" input
+			(at 550 95 180)
+			(uuid "c887e943-976b-49ac-a8fe-ef0eaa9a2982")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "GND" passive
+			(at 550 106.43 180)
+			(uuid "8b6957db-be90-47b5-bf55-27ccb400c688")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "TX_SCLK" input
+			(at 550 117.86 180)
+			(uuid "e4f093ca-7da0-4b6f-886a-b092c67f57dd")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "TX_SDATA" input
+			(at 550 129.29 180)
+			(uuid "529ba049-5a0e-495d-aefc-26c809fb1396")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "TX_FSYNC" input
+			(at 550 140.72 180)
+			(uuid "f611dcf1-fec1-4dfd-b728-c5380f194a65")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "TX_MCLK" input
+			(at 550 152.15 180)
+			(uuid "a4b4adef-ac39-4558-a578-9e1d84f50724")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "TX_WAVE_OUT" output
+			(at 550 163.58 180)
+			(uuid "e5a19870-f78d-4f99-9bf0-150656c22850")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "TX_COIL_A" passive
+			(at 550 175.01 180)
+			(uuid "0eafc60d-d711-40c4-9759-aaac208b1751")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "TX_COIL_B" passive
+			(at 550 186.44 180)
+			(uuid "e1c71876-2f74-48b2-aa08-a56c21364b3f")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(pin "TX_DRIVER_PENDING" passive
+			(at 550 197.87 180)
+			(uuid "b3f9a4bf-f7ae-4a94-be0d-61a5f3583c48")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(instances
+			(project "MRAS_Team29_OnePCB"
+				(path "/a8803dca-99fe-4359-9255-1ad440806a58"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

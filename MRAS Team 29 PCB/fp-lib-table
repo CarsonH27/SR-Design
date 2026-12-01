@@ -1,0 +1,1 @@
+(fp_lib_table (lib (name "MRAS_Placement") (type "KiCad") (uri "${KIPRJMOD}/MRAS_Placement.pretty") (options "") (descr "MRAS provisional placement shapes")))

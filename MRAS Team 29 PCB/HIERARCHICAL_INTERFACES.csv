@@ -1,0 +1,30 @@
+Sheet,Net name,Sheet pin direction,Electrical note
+Power,+5V_SYS,output,existing supply
+Power,+3V3_D,output,digital 3.3V
+Power,+3V3_A,output,analog 3.3V
+Power,+5V_RX,output,retained but no longer used by RX buffer
+Power,+5V_TX,output,"DNP TX power link, not used by AD9833 source"
+Power,GND,passive,
+STM32,+3V3_D,input,
+STM32,+3V3_A,input,
+STM32,GND,passive,
+STM32,RX_OUT_3V3,input,through 3.3k/4.7k divider
+TX_AD9833,+3V3_A,input,
+TX_AD9833,GND,passive,
+TX_AD9833,TX_SCLK,input,not mapped to MCU
+TX_AD9833,TX_SDATA,input,not mapped to MCU
+TX_AD9833,TX_FSYNC,input,not mapped to MCU
+TX_AD9833,TX_MCLK,input,not mapped to clock
+TX_AD9833,TX_WAVE_OUT,output,not connected to coil driver
+TX_AD9833,TX_COIL_A,passive,driver not populated
+TX_AD9833,TX_COIL_B,passive,driver not populated
+TX_AD9833,TX_DRIVER_PENDING,passive,reserved
+RX_Buffer,+3V3_A,input,
+RX_Buffer,GND,passive,
+RX_Buffer,RX_COIL_A,passive,coil at bias
+RX_Buffer,RX_COIL_B,passive,coil to buffer + input
+RX_Buffer,RX_OUT_3V3,output,3.3V max reference
+Coils,RX_COIL_A,passive,530nH L40 external
+Coils,RX_COIL_B,passive,530nH L40 external
+Coils,TX_COIL_A,passive,pending TX coil connector
+Coils,TX_COIL_B,passive,pending TX coil connector

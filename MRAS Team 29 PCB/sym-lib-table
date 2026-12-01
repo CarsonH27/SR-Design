@@ -1,0 +1,1 @@
+(sym_lib_table (lib (name "MRAS")(type "KiCad")(uri "${KIPRJMOD}/MRAS_Custom.kicad_sym")(options "")(descr "MRAS engineering starter symbols")))
