@@ -47,7 +47,7 @@ Remaining Work
 - [ ] Doug: verify receiver bias, feedback, unused amplifier configuration and output signal on the bench.
 - [ ] Carson: review ADC scaling and input protection; finalize MCU pin assignments and firmware interfaces.
 - [ ] Carson: add the firmware project and verify build, flashing, ADC acquisition, calibration and classification on the final hardware.
-- [ ] Team: finalize coil connectors, component footprints and physical integration.
+- [ ] Peter: finalize coil connectors, component footprints and physical integration.
 - [ ] Run schematic ERC, update PCB from schematic (F8), complete placement and routing, and run DRC before fabrication.
 Supporting Files
 - MERGE_NOTES.md: electrical assumptions and integration details.
